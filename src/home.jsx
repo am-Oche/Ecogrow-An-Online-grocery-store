@@ -166,7 +166,7 @@ function BestDeal() {
 
 function PartnerLogo({ p }) {
   const c = "#2a3a33";
-  const common = { width: 170, height: 90, viewBox: "0 0 170 90", role: "img", "aria-label": p.name + " (placeholder logo)" };
+  const common = { width: 170, height: 90, viewBox: "0 0 170 90", role: "img", "aria-label": p.name };
   if (p.style === "seal") return <svg {...common}><circle cx="45" cy="45" r="32" fill="none" stroke={c} strokeWidth="2" /><circle cx="45" cy="45" r="25" fill="none" stroke={c} strokeWidth="1" strokeDasharray="2 3" /><path d="M45 26c8 6 8 20 0 32-8-12-8-26 0-32Z" fill={c} /><text x="88" y="52" fontFamily="Plus Jakarta Sans" fontWeight="800" fontSize="20" letterSpacing="3" fill={c}>{p.name.toUpperCase()}</text></svg>;
   if (p.style === "script") return <svg {...common}><text x="85" y="44" textAnchor="middle" fontFamily="Caveat" fontWeight="700" fontSize="40" fill={c}>Sweet</text><text x="85" y="72" textAnchor="middle" fontFamily="Plus Jakarta Sans" fontWeight="800" fontSize="16" letterSpacing="6" fill={c}>GARDEN</text></svg>;
   if (p.style === "leaf") return <svg {...common}><path d="M22 66c0-24 14-40 40-42-2 26-18 42-40 42Zm0 0 22-22" fill="none" stroke={c} strokeWidth="3" strokeLinecap="round" /><text x="72" y="44" fontFamily="Plus Jakarta Sans" fontWeight="800" fontSize="19" fill={c}>Green</text><text x="72" y="66" fontFamily="Plus Jakarta Sans" fontWeight="500" fontSize="17" fill={c}>Valley</text></svg>;
