@@ -54,7 +54,7 @@ window.ECO_CONFIG = {
     promoCodes: { FRESH10: 0.10, FIRST60: 0.60 },
   },
   deal: {
-    endsAt: "2026-10-22T20:30:00",        // drives the "Today's Best Deal" countdown
+    endsAt: "2026-12-31T20:30:00",        // drives the "Today's Best Deal" countdown
   },
 
   /* ---- NAVIGATION: add / remove / rename / reorder freely ---- */

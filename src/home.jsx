@@ -132,7 +132,6 @@ function DeliveryBanner() {
         </div>
         <div className="rider" style={{ position: "relative", alignSelf: "end", height: "100%" }}>
           <img src={b.img} alt="Delivery rider on a scooter carrying a grocery box" loading="lazy" style={{ position: "absolute", right: -10, bottom: -28, width: "min(460px, 115%)", transform: `translateX(${drive}px)`, willChange: "transform", filter: "drop-shadow(0 20px 24px rgba(0,0,0,.25))" }} />
-          <span className="replace-tag" style={{ top: 14, right: 14 }}>Replace with photo cutout</span>
         </div>
       </div>
     </section>
@@ -178,7 +177,7 @@ function Partners() {
   const list = DATA.partners;
   return (
     <section className="wrap section rv">
-      <SectionHeading center title="Our organic farm partners" sub="Placeholder logos — replace with the client's real partner marks." />
+      <SectionHeading center title="Our organic farm partners" sub="Fresh from trusted local farms, delivered to your door." />
       <div className="marquee" aria-label="Farm partners">
         <div className="marquee-track">
           {[...list, ...list, ...list].map((p, k) => (
